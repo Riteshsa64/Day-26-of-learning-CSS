@@ -1,0 +1,10 @@
+.container{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    background-color: yellow;
+    border-radius: 50%;
+    box-shadow: 00px 0px 10px 10px red;
+}
+
+/* offset-x offset-y blur radius spread-radius */
